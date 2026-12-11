@@ -1,0 +1,55 @@
+/* Reset CSS */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: var(--font-text);
+}
+
+
+:root{
+    --font-text: "Montserrat", sans-serif;
+    --color-brown-200: #c88219;
+    --color-brown-800: #2a1b04;
+    --color-light: #f4f4f4;
+
+}
+
+.hero{
+    min-height: 100dvh;
+     background-image: linear-gradient(to top ,rgba(0, 0, 0, .8), rgba(0, 0, 0, .4)), url(../images/pexels-cottonbro-5474034.jpg); /*linargradiente escurece a imagem para a letra aparecer */
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    align-content: center;
+    text-align: center;
+    padding-inline: 30px;
+    text-wrap: balance;
+    color: var(--color-light);
+}
+
+.hero-text{
+    font-size: 3vmin;
+    width: 70%;
+    text-wrap: balance;
+    line-height: 1.6;
+    margin: 30px auto 50px;
+
+}
+
+.btn{
+    width: 200px;
+    color: var(--color-brown-200);
+    text-decoration: none;
+    border: 1px solid var(--color-brown-200);
+    padding: 10px 30px;
+    letter-spacing: 1px;
+    border-radius: 70px;
+    font-weight: 600;
+    transition: .5s;
+
+}
+
+.btn:hover{
+    background-color: var(--color-brown-800);
+}

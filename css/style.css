@@ -1,0 +1,185 @@
+:root{
+    --font-body: font-family: "Poppins", sans-serif;
+    --color-blue: #000033;
+    --color-orange: #f60;
+    --color-pink: #dc143c;
+}
+
+@property --text-color{
+    syntax: "<color>";
+    inherits: true;
+    initial-value: #dc143c;
+
+}
+
+@property --text-size{
+    syntax: "<length>";
+    inherits: true;
+    initial-value: 60px;
+}
+
+
+ 
+
+
+body {
+    color: #3c3fef;
+
+}
+
+h1 {
+    font-size: 40px;
+    font-weight: 400;
+    color: #18194e;
+    text-align: center;
+    text-decoration: underline;
+    font-family: var(--font-body);
+}
+
+h2 {
+    font-size: 28px;
+    font-weight: 300;
+    text-align: center;
+    font-family: var(--font-body);
+}
+
+p {
+    font-size: 20px;
+    font-weight: 600;
+    text-align: center;
+    text-transform: uppercase;
+    line-height: 1.5;
+    /* espaçamento entre as linhas */
+    letter-spacing: 2px;
+    /* espaçamento entre as letras */
+    word-spacing: 4px;
+    /* espaçamento entre as palavras */
+    white-space: pre-line;
+    /* mantém quebras de linha */
+    font-family: var(--font-body);
+}
+
+a {
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: 600;
+    transition: .1s;
+    /* efeito de transição suave */
+
+}
+
+a:hover {
+    color: #9fb7ff;
+    text-decoration: underline;
+    text-shadow: 1px 1px 30px black;
+    /* sombra do texto */
+}
+
+#paragrafo-1 {
+    font-size: 20px;
+    color: #18194e;
+}
+
+
+.paragrafo {
+    color: #336699;
+    font-size: 25px;
+    font-weight: 600;
+}
+
+.link {
+    font-size: 15px;
+    font-weight: 900;
+    letter-spacing: 1px;
+    text-decoration: none;
+}
+
+/* .container{
+    color: #999999;
+}
+
+.container-tittle{
+    font-size: 50px;
+    
+}
+
+.container-text{
+    font-size: 15px;
+    font-weight: 700;
+} 
+
+.container-link{
+    font-size: 20px;
+    font-weight: 700;
+    text-decoration: none;
+    color: #dc143c
+} */
+
+
+/* Nesting Funcionando */
+.container {
+    color: #999999;
+
+    h1 {
+        font-size: 50px;
+    }
+
+    p {
+        font-size: 15px;
+        font-weight: 700;
+        color: var(--color-blue);
+    }
+
+    a {
+        font-size: 20px;
+        font-weight: 700;
+        text-decoration: none;
+        color: #dc143c
+    }
+
+    &:hover {
+        font-weight: 900;
+    }
+
+}
+
+ol,
+ul {
+    list-style-type: none;
+    /* tipo de marcador */
+
+}
+
+.galeria img {
+    width: 300px;
+    height: 200px;
+    border-radius: 10px;
+    margin: 10px;
+    transition: .3s;
+    /* efeito de transição suave */
+    max-width: 300px;
+    /* largura máxima da imagem */
+    ;
+    min-width: 200px;
+    /* largura mínima da imagem */
+    ;
+
+    &:hover {
+        filter: grayscale(0);
+        /* escurece a imagem */
+
+    }
+}
+
+/* img{
+    width: 100%;
+} */
+
+.titulos-images{
+    color: var(--color-orange);
+}
+
+.naosei h2{
+    color:var(--text-color);
+    font-size: var(--text-size);
+}
